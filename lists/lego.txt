@@ -8,6 +8,10 @@ minifigure only
 minifigures only
 minifig only
 minifigs only
+minifig lot
+minifigs lot
+minifigure lot
+minifigures lot
 building blocks
 light kit
 lighting kit

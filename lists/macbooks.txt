@@ -23,3 +23,8 @@ cracked
 broken
 not working
 as is
+intel
+a1534
+m3-7y32
+m3-6y30
+m5-6y54

@@ -1,10 +1,53 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-27",
   "licence": "CC-BY-4.0",
+  "general": {
+    "slug": "general",
+    "name": "Most items",
+    "exclude": [
+      "box only",
+      "empty box",
+      "parts only",
+      "for parts",
+      "for repair",
+      "not working",
+      "broken",
+      "faulty",
+      "defective",
+      "as is",
+      "replica",
+      "fake",
+      "knockoff",
+      "knock off",
+      "photo of",
+      "picture of"
+    ],
+    "exceptions": [
+      "not broken",
+      "not faulty",
+      "not fake",
+      "not a fake",
+      "not a replica"
+    ]
+  },
   "lists": [
     {
       "slug": "pokemon-cards",
       "name": "Pokémon cards",
+      "match": [
+        "pokemon",
+        "pokémon",
+        "pikachu",
+        "charizard",
+        "umbreon",
+        "mewtwo",
+        "elite trainer box",
+        "etb",
+        "prismatic evolutions",
+        "ascended heroes",
+        "delta reign"
+      ],
+      "categories": [],
       "exclude": [
         "proxy",
         "custom",
@@ -43,6 +86,14 @@
     {
       "slug": "labubu",
       "name": "Labubu figures",
+      "match": [
+        "labubu",
+        "pop mart",
+        "popmart",
+        "the monsters",
+        "zimomo"
+      ],
+      "categories": [],
       "exclude": [
         "lafufu",
         "fake",
@@ -53,6 +104,7 @@
         "trading card",
         "card lot",
         "hobby box",
+        "how2work",
         "for labubu",
         "clothes",
         "outfit",
@@ -81,6 +133,12 @@
     {
       "slug": "lego",
       "name": "LEGO sets",
+      "match": [
+        "lego"
+      ],
+      "categories": [
+        "19006"
+      ],
       "exclude": [
         "compatible",
         "custom",
@@ -92,6 +150,10 @@
         "minifigures only",
         "minifig only",
         "minifigs only",
+        "minifig lot",
+        "minifigs lot",
+        "minifigure lot",
+        "minifigures lot",
         "building blocks",
         "light kit",
         "lighting kit",
@@ -127,6 +189,29 @@
     {
       "slug": "graphics-cards",
       "name": "graphics cards",
+      "match": [
+        "rtx",
+        "gtx",
+        "geforce",
+        "radeon",
+        "graphics card",
+        "gpu",
+        "rx 9070",
+        "rx 9060",
+        "rx 7900",
+        "rx 7800",
+        "rx 7700",
+        "rx 7600",
+        "rx 6900",
+        "rx 6800",
+        "rx 6700",
+        "rx 6600",
+        "arc b580",
+        "arc a770"
+      ],
+      "categories": [
+        "27386"
+      ],
       "exclude": [
         "box only",
         "empty box",
@@ -163,6 +248,10 @@
     {
       "slug": "iphones",
       "name": "iPhones",
+      "match": [
+        "iphone"
+      ],
+      "categories": [],
       "exclude": [
         "case for",
         "clear case",
@@ -208,6 +297,12 @@
     {
       "slug": "macbooks",
       "name": "MacBooks",
+      "match": [
+        "macbook"
+      ],
+      "categories": [
+        "111422"
+      ],
       "exclude": [
         "for parts",
         "parts only",
@@ -233,7 +328,12 @@
         "cracked",
         "broken",
         "not working",
-        "as is"
+        "as is",
+        "intel",
+        "a1534",
+        "m3-7y32",
+        "m3-6y30",
+        "m5-6y54"
       ],
       "exceptions": [
         "no icloud lock",
@@ -247,6 +347,24 @@
     {
       "slug": "game-consoles",
       "name": "game consoles",
+      "match": [
+        "ps5",
+        "ps4",
+        "playstation 5",
+        "playstation 4",
+        "xbox series",
+        "xbox one",
+        "nintendo switch",
+        "switch oled",
+        "switch lite",
+        "switch 2",
+        "steam deck",
+        "rog ally",
+        "console"
+      ],
+      "categories": [
+        "139971"
+      ],
       "exclude": [
         "box only",
         "empty box",
@@ -262,6 +380,8 @@
         "case only",
         "controller only",
         "dock only",
+        "tablet only",
+        "screen only",
         "faceplate",
         "charging stand",
         "japan version",
@@ -276,6 +396,32 @@
     {
       "slug": "retro-games",
       "name": "retro games",
+      "match": [
+        "nes",
+        "snes",
+        "n64",
+        "nintendo 64",
+        "gamecube",
+        "game boy",
+        "gameboy",
+        "gba",
+        "gbc",
+        "sega",
+        "genesis",
+        "mega drive",
+        "dreamcast",
+        "atari",
+        "ps1",
+        "ps2",
+        "psx",
+        "playstation 1",
+        "playstation 2",
+        "famicom",
+        "neo geo",
+        "retro game",
+        "cib"
+      ],
+      "categories": [],
       "exclude": [
         "reproduction",
         "repro",
@@ -298,7 +444,10 @@
         "rom hack",
         "parts only",
         "not working",
-        "broken"
+        "broken",
+        "xmas gift",
+        "christmas gift",
+        "birthday gift"
       ],
       "exceptions": [
         "not a repro",
@@ -311,6 +460,21 @@
     {
       "slug": "sneakers",
       "name": "sneakers",
+      "match": [
+        "sneaker",
+        "jordan",
+        "air jordan",
+        "yeezy",
+        "nike dunk",
+        "dunk low",
+        "dunk high",
+        "air max",
+        "air force 1",
+        "new balance",
+        "adidas samba",
+        "asics gel"
+      ],
+      "categories": [],
       "exclude": [
         "replica",
         "fake",
@@ -329,11 +493,21 @@
         "kids",
         "youth",
         "grade school",
+        "gs size",
+        "3.5y",
+        "4.5y",
+        "5.5y",
+        "6.5y",
+        "size 4y",
+        "size 5y",
+        "size 6y",
+        "size 7y",
         "baby",
         "box only",
         "empty box",
         "laces only",
         "insoles only",
+        "cleat",
         "keychain",
         "shirt",
         "hoodie",
@@ -346,6 +520,27 @@
     {
       "slug": "watches",
       "name": "watches",
+      "match": [
+        "watch",
+        "wristwatch",
+        "rolex",
+        "omega",
+        "seiko",
+        "grand seiko",
+        "tudor",
+        "cartier",
+        "patek",
+        "audemars",
+        "tag heuer",
+        "breitling",
+        "submariner",
+        "speedmaster",
+        "datejust",
+        "g-shock"
+      ],
+      "categories": [
+        "31387"
+      ],
       "exclude": [
         "homage",
         "replica",
@@ -354,6 +549,9 @@
         "custom",
         "seiko mod",
         "nh35",
+        "swatch",
+        "moonswatch",
+        "bioceramic",
         "aftermarket",
         "box only",
         "empty box",
@@ -362,6 +560,7 @@
         "watch strap",
         "watch band",
         "band link",
+        "buckle",
         "bracelet only",
         "watch bracelet",
         "dial only",
@@ -380,6 +579,21 @@
     {
       "slug": "sports-cards",
       "name": "sports cards",
+      "match": [
+        "rookie",
+        "psa",
+        "bgs",
+        "sgc",
+        "topps",
+        "panini",
+        "prizm",
+        "upper deck",
+        "bowman",
+        "donruss"
+      ],
+      "categories": [
+        "261328"
+      ],
       "exclude": [
         "reprint",
         "custom",
@@ -401,6 +615,22 @@
     {
       "slug": "camera-lenses",
       "name": "camera lenses",
+      "match": [
+        "lens",
+        "nikkor",
+        "fujinon",
+        "summicron",
+        "summilux",
+        "zeiss",
+        "sigma",
+        "tamron",
+        "samyang",
+        "rokinon",
+        "voigtlander"
+      ],
+      "categories": [
+        "3323"
+      ],
       "exclude": [
         "fungus",
         "haze",

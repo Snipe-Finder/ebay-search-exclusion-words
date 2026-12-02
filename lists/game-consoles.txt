@@ -12,6 +12,8 @@ skin
 case only
 controller only
 dock only
+tablet only
+screen only
 faceplate
 charging stand
 japan version

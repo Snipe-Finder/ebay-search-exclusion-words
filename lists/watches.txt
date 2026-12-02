@@ -5,6 +5,9 @@ clone
 custom
 seiko mod
 nh35
+swatch
+moonswatch
+bioceramic
 aftermarket
 box only
 empty box
@@ -13,6 +16,7 @@ strap only
 watch strap
 watch band
 band link
+buckle
 bracelet only
 watch bracelet
 dial only
