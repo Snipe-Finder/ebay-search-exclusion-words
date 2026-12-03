@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "licence": "CC-BY-4.0",
   "general": {
     "slug": "general",
@@ -120,7 +120,10 @@
         "pattern",
         "handmade",
         "custom",
-        "keychain only"
+        "keychain only",
+        "backpack",
+        "labubu mug",
+        "coffee mug"
       ],
       "exceptions": [
         "not lafufu",
@@ -447,7 +450,9 @@
         "broken",
         "xmas gift",
         "christmas gift",
-        "birthday gift"
+        "birthday gift",
+        "switch 2",
+        "switch online"
       ],
       "exceptions": [
         "not a repro",
@@ -513,7 +518,8 @@
         "hoodie",
         "socks",
         "poster",
-        "sticker"
+        "sticker",
+        "yeezy colorway"
       ],
       "exceptions": []
     },
@@ -572,7 +578,10 @@
         "parts only",
         "for parts",
         "for repair",
-        "not working"
+        "not working",
+        "desk watch",
+        "desk clock",
+        "wall clock"
       ],
       "exceptions": []
     },

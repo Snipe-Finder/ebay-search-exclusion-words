@@ -29,3 +29,6 @@ parts only
 for parts
 for repair
 not working
+desk watch
+desk clock
+wall clock

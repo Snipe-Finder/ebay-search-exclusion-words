@@ -24,3 +24,6 @@ pattern
 handmade
 custom
 keychain only
+backpack
+labubu mug
+coffee mug
